@@ -1,0 +1,7 @@
+# Demo / Internship setting: block all search engine crawlers
+User-agent: *
+Disallow: /
+
+# When launching commercially, replace "Disallow: /" with:
+# Allow: /
+# Sitemap: https://www.davesrental.example/sitemap.xml

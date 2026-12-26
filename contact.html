@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dave’s Rental | Reliable Car Rental &amp; Airport Transfers in Enugu</title>
+  <meta name="description" content="Rent clean sedans, SUVs, and chauffeur-driven vehicles from Dave’s Rental. Transparent daily rates and punctual airport pickups." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <!-- SHARED HEADER -->
+<header>
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Dave’s Rental</a>
+
+    <button
+      class="menu-btn"
+      id="menuBtn"
+      type="button"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="mainNav"
+    >
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+    </button>
+
+    <nav id="mainNav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </div>
+</header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact &amp; Reservations</h1>
+        <p>Send a booking inquiry or reach our dispatch desk directly.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid-2">
+        <div class="card">
+  <h2>Send a Booking Request</h2>
+  <p class="demo-note">Demonstration form only</p>
+
+  <form id="contactForm" novalidate>
+    <div class="form-group">
+      <label for="fullName">Full Name *</label>
+      <input id="fullName" type="text" placeholder="e.g. Chinedu Eze" aria-describedby="fullNameError" />
+      <small class="error-msg" id="fullNameError" aria-live="polite"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone / WhatsApp Number *</label>
+      <input id="phone" type="tel" placeholder="+234 800 000 0000" aria-describedby="phoneError" />
+      <small class="error-msg" id="phoneError" aria-live="polite"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="vehicleChoice">Vehicle Class *</label>
+      <select id="vehicleChoice" aria-describedby="vehicleChoiceError">
+        <option value="">-- Select a vehicle class --</option>
+        <option value="Compact Sedan">Compact Sedan</option>
+        <option value="Mid-Size SUV">Mid-Size SUV</option>
+        <option value="Executive Saloon">Executive Saloon</option>
+        <option value="7-Seater Van">7-Seater Van</option>
+      </select>
+      <small class="error-msg" id="vehicleChoiceError" aria-live="polite"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="pickupDate">Pickup Date *</label>
+      <input id="pickupDate" type="date" aria-describedby="pickupDateError" />
+      <small class="error-msg" id="pickupDateError" aria-live="polite"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="notes">Trip Notes</label>
+      <textarea id="notes" rows="3" placeholder="Pickup location, self-drive or with driver..."></textarea>
+    </div>
+
+    <button class="btn btn-dark" type="submit">Submit Booking Request</button>
+    <div class="success-banner" id="bookingSuccess" role="status" aria-live="polite" hidden></div>
+  </form>
+</div>
+
+
+
+        <div class="card">
+          <h2>Office Details</h2>
+          <p><strong>Address:</strong> 5B Rangers Avenue, Independence Layout, Enugu</p>
+          <p><strong>Phone:</strong> +234 800 000 0000</p>
+          <p><strong>Email:</strong> bookings@davesrental.example</p>
+          <p><strong>Hours:</strong> Mon–Sat, 7:00 AM – 8:00 PM</p>
+
+
+    <h2>Quick Contact</h2>
+    <p>Reach Dave’s Rental directly via WhatsApp, phone, or email.</p>
+
+    <div class="contact-actions" aria-label="Direct booking options">
+      <a class="action-btn btn-whatsapp" id="whatsappBtn" href="https://wa.me" target="_blank" rel="noopener noreferrer">
+        Chat on WhatsApp
+      </a>
+      <a class="action-btn btn-call" id="callBtn" href="tel:+2348000000000">
+        Call +234 800 000 0000
+      </a>
+      <a class="action-btn btn-email" id="emailBtn" href="mailto:davesrental@example.com">
+        Send an Email
+      </a>
+    </div>
+        </div>
+<div class="card">
+    <h2 id="mapSocialHeading">Find Us &amp; Follow Dave’s Rental</h2>
+    <p>Demonstration map centered on Awka. Replace with Dave’s Rental’s verified Google Maps pin before launch.</p>
+    <!-- Clean Zero-Error Demo Location Box (No third-party cookie/autofocus console errors) -->
+<div class="map-demo-box" role="region" aria-label="Office location map preview">
+  <p><strong>📍 Dave’s Rental — Enugu Branch</strong></p>
+  <p>5B Rangers Avenue, Independence Layout, Enugu</p>
+  <a
+    class="btn btn-dark"
+    href="https://openstreetmap.org"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Open Interactive Map in New Tab
+  </a>
+</div>
+
+    <!-- Demonstration Social Media Icon Links -->
+    <div class="social-row" aria-label="Dave’s Rental social media links">
+      <a
+        class="social-link"
+        href="https://example.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Follow Dave’s Rental on Instagram (demonstration link)"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+          <circle cx="12" cy="12" r="4"></circle>
+          <circle cx="17.5" cy="6.5" r="1"></circle>
+        </svg>
+        <span>Instagram</span>
+      </a>
+
+      <a
+        class="social-link"
+        href="https://example.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Follow Dave’s Rental on Facebook (demonstration link)"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+        </svg>
+        <span>Facebook</span>
+      </a>
+
+      <a
+        class="social-link"
+        href="https://example.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Follow Dave’s Rental on X (demonstration link)"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 4l16 16M20 4L4 20"></path>
+        </svg>
+        <span>X</span>
+      </a>
+    </div>
+
+</div>
+        
+        <div class="card">
+  <h2>Send a Rental Enquiry</h2>
+  <p class="demo-note">Demonstration form only — no personal data is saved or transmitted.</p>
+
+  <form id="enquiryForm" novalidate>
+    <div class="form-group">
+      <label for="custName">Full Name *</label>
+      <input
+        id="custName"
+        name="custName"
+        type="text"
+        placeholder="e.g. Chinedu Eze"
+        aria-describedby="custNameError"
+      />
+      <small class="error-msg" id="custNameError" aria-live="polite"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="custEmail">Email Address *</label>
+      <input
+        id="custEmail"
+        name="custEmail"
+        type="email"
+        placeholder="e.g. driver@example.com"
+        aria-describedby="custEmailError"
+      />
+      <small class="error-msg" id="custEmailError" aria-live="polite"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="custPhone">Phone Number *</label>
+      <input
+        id="custPhone"
+        name="custPhone"
+        type="tel"
+        placeholder="e.g. +234 800 000 0000"
+        aria-describedby="custPhoneError"
+      />
+      <small class="error-msg" id="custPhoneError" aria-live="polite"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="serviceType">Service Needed *</label>
+      <select id="serviceType" name="serviceType" aria-describedby="serviceTypeError">
+        <option value="">-- Select a rental service --</option>
+        <option value="Daily Self-Drive">Daily Self-Drive</option>
+        <option value="Chauffeur-Driven Hire">Chauffeur-Driven Hire</option>
+        <option value="Airport Transfer">Airport Transfer</option>
+        <option value="Corporate Monthly Plan">Corporate Monthly Plan</option>
+      </select>
+      <small class="error-msg" id="serviceTypeError" aria-describedby="serviceTypeError" aria-live="polite"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="custMessage">Message *</label>
+      <textarea
+        id="custMessage"
+        name="custMessage"
+        rows="4"
+        placeholder="Tell us your preferred vehicle class, pickup city (e.g. Awka or Enugu), and dates..."
+        aria-describedby="custMessageError"
+      ></textarea>
+      <small class="error-msg" id="custMessageError" aria-live="polite"></small>
+    </div>
+
+    <button class="btn btn-dark" type="submit">Submit Enquiry</button>
+
+    <div class="success-banner" id="formSuccess" role="status" aria-live="polite" hidden></div>
+  </form>
+</div>
+
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+  <div class="container">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+    <p>
+      5B Rangers Avenue, Independence Layout, Enugu • +234 800 000 0000<br />
+      © <span id="year"></span> Dave’s Rental. All rights reserved. •
+      <a href="privacy.html">Privacy Policy</a> •
+      <a href="terms.html">Terms &amp; Conditions</a>
+    </p>
+  </div>
+</footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
